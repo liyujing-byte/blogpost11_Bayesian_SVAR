@@ -1,7 +1,5 @@
 # Blog Post 11: Bayesian SVAR with MCMC
 
-Author: Yujing Li
-
 ## Research question
 How does an unexpected 25-basis-point monetary tightening affect US output growth, inflation, and interest rates?
 

@@ -996,8 +996,6 @@ write_csv(
 readme_text <- c(
   "# Blog Post 11: Bayesian SVAR with MCMC",
   "",
-  "Author: Yujing Li",
-  "",
   "## Research question",
   paste(
     "How does an unexpected 25-basis-point monetary tightening",

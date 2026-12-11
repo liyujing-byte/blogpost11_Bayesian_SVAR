@@ -1071,8 +1071,8 @@ readme_text <- c(
   "- https://fred.stlouisfed.org/series/INDPRO",
   "- https://fred.stlouisfed.org/series/CPIAUCSL",
   "- https://fred.stlouisfed.org/series/FEDFUNDS",
-  "- Blog URL: add after publication.",
-  "- GitHub repository URL: add after repository creation."
+  "- Blog Post: https://liyujing-byte.github.io/website/blog/posts/post11/",
+  "- GitHub Repository: https://github.com/liyujing-byte/blogpost11_Bayesian_SVAR"
 )
 
 readme_path <- if (
